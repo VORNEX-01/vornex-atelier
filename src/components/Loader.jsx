@@ -61,7 +61,7 @@ export default function Loader() {
         })
       })
       const fonts = waitForFonts().then(() => {
-        performance.mark('ferrova:fonts')
+        performance.mark('vornex:fonts')
         useCloset.getState().setProgress(STAGES.fonts)
       })
 
@@ -69,7 +69,7 @@ export default function Loader() {
       // Plain timers, not the GSAP ticker, so the safety net works even if animation frames stall.
       const safety = setTimeout(() => {
         if (cancelled || finished) return
-        console.warn('[FERROVA] Loading took too long, revealing the site anyway.')
+        console.warn('[VORNEX] Loading took too long, revealing the site anyway.')
         finish()
       }, MAX_WAIT)
 
@@ -92,10 +92,10 @@ export default function Loader() {
     <div className="loader" ref={root} aria-hidden="true">
       <div className="loader__inner">
         <p className="loader__brand">
-          <span className="loader__mask"><span className="loader__word">FERROVA</span></span>
+          <span className="loader__mask"><span className="loader__word">VORNEX</span></span>
         </p>
         <div className="loader__meta">
-          <span>Weaving the collection</span>
+          <span>Preparing the atelier</span>
           <span ref={count} className="loader__count">000</span>
         </div>
         <div className="loader__track"><div ref={bar} className="loader__bar" /></div>

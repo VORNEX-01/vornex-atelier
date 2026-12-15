@@ -1,6 +1,6 @@
 import { Environment, Lightformer } from '@react-three/drei'
 
-/** Gallery lighting: warm key with soft shadows, a cool fill and a studio environment built from light cards. */
+/** A warm atelier key, a restrained cool fill and a soft copper rim for fabric depth. */
 export default function Lights({ shadowSize = 2048 }) {
   return (
     <>
@@ -21,6 +21,8 @@ export default function Lights({ shadowSize = 2048 }) {
         shadow-camera-far={20}
       />
       <spotLight position={[2.5, 3.6, 3.2]} angle={0.7} penumbra={1} intensity={22} color="#dfe8ff" distance={12} />
+      <directionalLight position={[4, 4.5, -4]} intensity={1.15} color="#d7a783" />
+      <spotLight position={[-4, 2.5, 3.5]} angle={0.58} penumbra={1} intensity={8} color="#f2d4b5" distance={16} />
       <Environment resolution={256} frames={1}>
         <Lightformer form="rect" intensity={2.2} color="#fff3e2" position={[0, 5, 2]} rotation-x={Math.PI / 2} scale={[14, 4, 1]} />
         <Lightformer form="rect" intensity={1.4} color="#ffffff" position={[-6, 2, 3]} rotation-y={Math.PI / 2.4} scale={[6, 3, 1]} />

@@ -8,18 +8,18 @@ export default function Outro() {
   return (
     <section id="outro" className="section outro" ref={root}>
       <div className="outro__copy">
-        <p className="eyebrow" data-reveal>04 — Visit</p>
+        <p className="eyebrow" data-reveal>04 / THE EXPERIENCE</p>
         <h2 className="display display--xl" data-reveal>
-          Every piece, <em>in your hands.</em>
+          Fashion, <em>in another dimension.</em>
         </h2>
         <div className="outro__cta" data-reveal>
-          <button className="btn btn--solid" onClick={() => scrollToId('hero')}>Back to the rail</button>
+          <button className="btn btn--solid" onClick={() => scrollToId('hero')}>Return to the rail <span aria-hidden="true">↗</span></button>
         </div>
       </div>
       <footer className="footer" data-reveal>
-        <span>© 2026 FERROVA</span>
-        <span>React · Three.js · R3F · GSAP</span>
-        <span>Drag · Tap · Arrow keys · Esc</span>
+        <span className="footer__brand">VORNEX <i>ATELIER</i></span>
+        <span>AN INTERACTIVE FASHION STUDY / 001</span>
+        <span>React · Three.js · GSAP</span>
       </footer>
     </section>
   )

@@ -32,24 +32,28 @@ export default function Hero() {
   return (
     <section id="hero" className="section hero" ref={root}>
       <div className="hero__top" data-hero>
-        <span>FW—26 · Interactive collection</span>
-        <span>{String(garments.length).padStart(2, '0')} pieces · Real-time 3D</span>
+        <span>VORNEX ATELIER / VOL. 01</span>
+        <span>{String(garments.length).padStart(2, '0')} silhouettes · Live 3D</span>
       </div>
       <div className="hero__copy">
+        <p className="hero__kicker" data-hero>THE FUTURE OF FEELING FASHION</p>
         <h1 className="hero__title">
           <span className="hero__line"><span>The Digital</span></span>
-          <span className="hero__line"><span><em>Closet</em></span></span>
+          <span className="hero__line"><span><em>Atelier.</em></span></span>
         </h1>
         <p className="hero__lede" data-hero>
-          Browse a wardrobe the way you would in the atelier. Slide pieces along the rail, pull one off and turn it in
-          the light.
+          A new way to experience what you wear. Explore the silhouettes, move each piece through the light, and get closer to every detail.
         </p>
         <div className="hero__cta" data-hero>
-          <button className="btn btn--solid" onClick={pull}>Pull a piece</button>
+          <button className="btn btn--solid" onClick={pull}>Explore the rail <span aria-hidden="true">↗</span></button>
           <button className="btn btn--ghost" onClick={() => scrollToId('craft')}>
-            Scroll to explore <span aria-hidden="true">↓</span>
+            Discover the craft <span aria-hidden="true">↓</span>
           </button>
         </div>
+      </div>
+      <div className="hero__edition" data-hero aria-hidden="true">
+        <span>01 — {String(garments.length).padStart(2, '0')}</span>
+        <span>AN INTERACTIVE FASHION STUDY</span>
       </div>
     </section>
   )

@@ -13,9 +13,9 @@ export default function Collection() {
     <section id="collection" className="section collection" ref={root}>
       <div className="panel collection__panel">
         <div className="collection__head" data-reveal>
-          <p className="eyebrow">03 — The collection</p>
+          <p className="eyebrow">03 / THE EDIT</p>
           <h2 className="display">
-            Nine pieces, <em>one rail.</em>
+            Nine silhouettes, <em>one rail.</em>
           </h2>
         </div>
         <ol className="list">
@@ -31,7 +31,7 @@ export default function Collection() {
                     <small>{g.category}</small>
                   </span>
                   <span className="list__price">{formatPrice(g.price)}</span>
-                  <span className="list__go" aria-hidden="true">→</span>
+                  <span className="list__go" aria-hidden="true">↗</span>
                 </button>
               </li>
             )

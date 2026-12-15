@@ -16,11 +16,14 @@ export default function Header() {
 
   return (
     <header className={`header ${ready ? 'is-ready' : ''} ${inspecting ? 'is-dim' : ''}`}>
-      <button className="brand" onClick={() => scrollToId('hero')} aria-label="FERROVA, back to top">
+      <button className="brand" onClick={() => scrollToId('hero')} aria-label="VORNEX Atelier, back to top">
         <span className="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M3 6h18M12 6v3.2M5 18l7-8.4 7 8.4z" /></svg>
+          <svg viewBox="0 0 24 24"><path d="M4 5.5 12 19l8-13.5M7.1 10.8h9.8" /></svg>
         </span>
-        FERROVA
+        <span className="brand__lockup">
+          <span className="brand__name">VORNEX</span>
+          <span className="brand__sub">ATELIER / 001</span>
+        </span>
       </button>
       <nav className="nav" aria-label="Sections">
         {LINKS.map(([id, label]) => (
@@ -30,7 +33,7 @@ export default function Header() {
         ))}
       </nav>
       <div className="bag" aria-live="polite">
-        Bag <span className="bag__count">{bag}</span>
+        Bag <span className="bag__count">{String(bag).padStart(2, '0')}</span>
       </div>
     </header>
   )
