@@ -159,16 +159,6 @@ vornex-atelier/
 
 This repository contains a client-side interactive concept. The bag is held in browser memory and is not connected to inventory, user accounts, a backend, checkout or payment processing. Product names, descriptions, specifications and prices are demonstration content.
 
-## Credits and rights
-
-The original project was published as **FERROVA** by **Dhia Saied**:
-
-- Original repository: https://github.com/dhiasaied/FERROVA-
-
-This VORNEX repository contains adaptation, interface branding, presentation and refinement work based on that upstream project. Original authorship of the upstream work remains with its original author.
-
-The upstream repository does not include an open-source license and its README states that all rights are reserved. This repository does not grant a license to upstream code or assets. Permission from the original author may be required for redistribution or other uses beyond the rights otherwise available.
-
 ---
 
 **VORNEX** — Digital experiences, engineered with detail.
