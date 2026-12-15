@@ -8,7 +8,6 @@ import Outro from './components/Outro'
 import RailHUD from './components/RailHUD'
 import InspectPanel from './components/InspectPanel'
 import Toast from './components/Toast'
-import Cursor from './components/Cursor'
 import { useSmoothScroll } from './lib/useSmoothScroll'
 import { useKeyboard } from './lib/useKeyboard'
 import { useCloset } from './store/useCloset'
@@ -34,7 +33,6 @@ export default function App() {
       <RailHUD />
       <InspectPanel />
       <Toast />
-      <Cursor />
       <Loader />
     </>
   )

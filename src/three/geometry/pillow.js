@@ -104,7 +104,7 @@ export function buildPillow(shape, opts = {}) {
     maxY = Math.max(maxY, p.y)
   }
   const minDim = Math.min(maxX - minX, maxY - minY)
-  const step = stepIn ?? THREE.MathUtils.clamp(minDim / 9, 0.006, 0.024)
+  const step = stepIn ?? THREE.MathUtils.clamp(minDim / 12, 0.005, 0.02)
   const roll = Math.min(rollIn, minDim * 0.45)
 
   const outline = resampleClosed(raw, step)

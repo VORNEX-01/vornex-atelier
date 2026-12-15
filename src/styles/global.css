@@ -93,12 +93,7 @@ svg {
 .stage canvas:active {
   cursor: grabbing;
 }
-@media (hover: hover) and (pointer: fine) {
-  .stage canvas,
-  .stage canvas:active {
-    cursor: none;
-  }
-}
+
 
 .stage__fallback {
   position: absolute;
@@ -859,49 +854,6 @@ main.is-inspecting * {
   height: 8px;
   border-radius: 50%;
   background: #9fd39a;
-}
-
-.cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 50;
-  pointer-events: none;
-  display: grid;
-  place-items: center;
-  width: 14px;
-  height: 14px;
-  margin: -7px 0 0 -7px;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  transition:
-    width 0.45s var(--ease),
-    height 0.45s var(--ease),
-    margin 0.45s var(--ease),
-    opacity 0.3s,
-    scale 0.3s var(--ease);
-}
-.cursor span {
-  opacity: 0;
-  transition: opacity 0.3s;
-}
-.cursor.has-label {
-  width: 64px;
-  height: 64px;
-  margin: -32px 0 0 -32px;
-}
-.cursor.has-label span {
-  opacity: 1;
-}
-.cursor.is-down {
-  scale: 0.85;
-}
-.cursor.is-hidden {
-  opacity: 0;
 }
 
 /* ───────── Loader ───────── */
