@@ -369,7 +369,7 @@ export function buildGarment(item) {
   const result = {
     fabric,
     hardware,
-    hangerWidth: built.clip ? 0.44 : built.p.shoulderW + 0.02,
+    hangerWidth: built.clip ? 0.44 : built.p.shoulderW * 0.78,
     bounds: {
       w: box.max.x - box.min.x,
       h: box.max.y - Math.min(box.min.y, -0.02) + 0.02,
